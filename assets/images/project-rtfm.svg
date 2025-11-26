@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="gR" x1="0" x2="1">
+      <stop offset="0" stop-color="#4a90e2"/>
+      <stop offset="1" stop-color="#50e3c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="16" fill="#071224"/>
+  <g transform="translate(40,40)">
+    <rect width="560" height="40" rx="8" fill="#08152a"/>
+    <g transform="translate(0,70)">
+      <rect x="0" y="40" width="160" height="140" rx="10" fill="#0f2540"/>
+      <rect x="190" y="20" width="220" height="180" rx="12" fill="url(#gR)" opacity="0.95"/>
+      <rect x="430" y="80" width="120" height="100" rx="10" fill="#6c8efb" opacity="0.85"/>
+      <path d="M210 60 L360 60" stroke="#fff" stroke-width="2" opacity="0.5"/>
+      <path d="M210 120 L360 120" stroke="#fff" stroke-width="2" opacity="0.5"/>
+      <circle cx="500" cy="130" r="8" fill="#fff" opacity="0.9"/>
+    </g>
+    <text x="12" y="34" fill="#d9f7ff" font-family="Poppins, sans-serif" font-size="18">Real Time File Management System</text>
+  </g>
+</svg>
